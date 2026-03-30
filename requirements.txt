@@ -53,7 +53,7 @@ pycparser==2.23 ; python_version >= "3.10" and python_version < "4.0" and platfo
 pydantic-core==2.41.5 ; python_version >= "3.10" and python_version < "4.0"
 pydantic==2.12.5 ; python_version >= "3.10" and python_version < "4.0"
 pyflakes==3.1.0 ; python_version >= "3.10" and python_version < "4.0"
-pygments==2.19.2 ; python_version >= "3.10" and python_version < "4.0"
+pygments==2.20.0 ; python_version >= "3.10" and python_version < "4.0"
 pylint==4.0.4 ; python_version >= "3.10" and python_version < "4.0"
 pyre-check==0.9.25 ; python_version >= "3.10" and python_version < "4.0"
 pyre-extensions==0.0.32 ; python_version >= "3.10" and python_version < "4.0"
